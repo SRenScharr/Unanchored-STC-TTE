@@ -1,0 +1,14 @@
+# Simulation and tool outputs (regenerate from the code)
+simulation/results/
+stc_tool/output/
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Logs and OS files
+*.log
+Thumbs.db
+.DS_Store

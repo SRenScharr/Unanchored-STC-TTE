@@ -1,0 +1,3 @@
+"Method","Hazard ratio (95% CI)","RMST difference, months (95% CI)","Survival difference at 24 months (95% CI)"
+"Naive (unadjusted)","0.949 (0.785, 1.149)","0.590 (-0.590, 1.770)","0.004 (-0.069, 0.077)"
+"STC (covariate-adjusted)","0.772 (0.633, 0.941)","1.817 (0.511, 3.122)","0.080 (-0.006, 0.166)"

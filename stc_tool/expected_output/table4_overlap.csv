@@ -1,0 +1,6 @@
+"Quantity","Value"
+"IPD arm sample size","400"
+"Effective sample size (ESS) after reweighting to comparator","143.9"
+"ESS as % of IPD arm","36.0%"
+"Max |SMD| across covariates","0.794"
+"Covariates imbalanced (|SMD| > 0.1)","7 of 7"
